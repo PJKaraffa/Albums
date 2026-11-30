@@ -14,6 +14,10 @@ Run `supabase-add-track-listing.sql` once in the Supabase SQL Editor, then uploa
 
 The LP and CD loaders automatically request Supabase data in stable 1,000-row pages until every accessible record has loaded. This removes the standard Supabase API display limit without changing the database or requiring additional SQL.
 
+## Copy-count filter
+
+The LP and CD toolbars include a copy-count dropdown for all albums, multiple copies only, or single copies only. Copy counts use the same normalized Artist + Title grouping as the collection cards and respect the active search, collector, genre, instrument, and condition filters.
+
 The CD Collection is a separate page and Supabase table. Run
 `supabase-add-cds.sql` once, then upload `cds.html` and `cds.js` with the other
 website files. LPs remain in `albums`; CDs are stored separately in `cds`.
