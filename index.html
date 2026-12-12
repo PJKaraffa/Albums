@@ -87,7 +87,7 @@
         <label>Sleeve condition<select id="sleeveCondition"><option>Mint (M)</option><option selected>Near Mint (NM)</option><option>Excellent (EX)</option><option>Very Good Plus (VG+)</option><option>Very Good (VG)</option><option>Good Plus (G+)</option><option>Good (G)</option><option>Fair (F)</option><option>Poor (P)</option><option>No Cover</option></select></label>
         <label>Label<input id="recordLabel" maxlength="100" placeholder="Columbia"></label>
         <label>Catalog number<input id="catalogNumber" maxlength="80" placeholder="CL 1355"></label>
-        <label>Barcode<input id="barcode" maxlength="100" placeholder="Scan or enter barcode"></label>
+        <label>Barcode<div class="barcode-entry"><input id="barcode" maxlength="100" placeholder="Scan, enter, or generate barcode"><button id="generateBarcodeBtn" class="outline" type="button">Generate</button></div><small class="field-help">Each physical copy should have its own barcode.</small></label>
         <label>Status<select id="status"><option value="IN_STOCK">IN_STOCK</option><option value="HELD">HELD — Short-term / System cart hold</option><option value="PUT_ASIDE">PUT_ASIDE — Manual / Long-term hold</option><option value="SOLD">SOLD</option></select></label>
         <label>Pressing type<select id="pressingType"><option value="">Not specified</option><option>Original Pressing</option><option>Reissue</option><option>Bootleg</option><option>Special Edition</option><option>Club Edition</option></select></label>
         <label>Purchased from<input id="purchasedFrom" maxlength="160" placeholder="Record store, seller, show, or website"></label>
@@ -152,6 +152,7 @@
   </dialog>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="app.js?v=31"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+  <script src="app.js?v=32"></script>
 </body>
 </html>
